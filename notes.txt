@@ -1,1 +1,1 @@
-My first Git project
+Text from main branch
